@@ -1,0 +1,7 @@
+﻿bot.py.backup
+bot.py.damaged
+language.txt
+patch_language.py
+.env
+venv/
+__pycache__/
